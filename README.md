@@ -13,4 +13,5 @@ FastAPI + SQLite prototype for civic waste classification, routing, and collecti
 - Current classification uses rule/filename-based MVP logic; ML vision model upgrade is planned.
 - Full source code upload pending due to local power outage.
 
-# Author: Amna Khurram 
+## Author: 
+Amna Khurram 
