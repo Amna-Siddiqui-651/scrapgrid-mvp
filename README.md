@@ -6,6 +6,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-MVP-orange)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
 ---
 
@@ -38,6 +39,27 @@
 - **Simulated Data:** All location, buyer, and ticket entries (e.g., North Nazimabad / Surjani Town demo records) are **simulated/seeded data** for demonstration purposes. This is not an official government deployment.
 - **Rule-Based MVP Logic:** The current version uses deterministic rule-based / filename-based classification rather than a live trained computer-vision model.
 - **Planned AI Upgrade:** Integration of a lightweight ML/vision model for automated photo-based scrap classification is planned for future iterations.
+
+---
+
+---
+
+## Contributing
+
+Contributions, issues, and feature requests are welcome. Feel free to open an issue or submit a pull request if you'd like to help improve ScrapGrid.
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
+---
+
+## Author
+
+**Amna Khurram Ali Siddiqui**  
+GitHub: [@Amna-Siddiqui-651](https://github.com/Amna-Siddiqui-651)
 
 ---
 
